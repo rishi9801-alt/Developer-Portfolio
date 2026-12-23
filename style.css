@@ -130,3 +130,18 @@
         height: 175px;
     }
 }
+/* Project development status */
+.project-status {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    color: #67e8f9;
+    font-size: 0.78rem;
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 0.03em;
+    padding: 8px 12px;
+    border: 1px solid rgba(103, 232, 249, 0.25);
+    border-radius: 6px;
+    background: rgba(103, 232, 249, 0.06);
+    cursor: default;
+}
